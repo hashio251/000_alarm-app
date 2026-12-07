@@ -7,7 +7,7 @@
 <img src="./screen-image-worldtime.png" alt="アプリの画面イメージ" width="200px">
 </div>
 
-[CALM & CLEAR | アラーム](https://hashio251.github.io/000_alarm-app/)
+[CALM & CLEAR | アラーム　▶︎ ページへ移動するにはこのリンクをクリック](https://hashio251.github.io/000_alarm-app/)
 
 Figma の `2026-11-09_mocup` と `2026-11-30_mood-board｜Calm & Clear` を参考にしたブラウザ版アラームのプロトタイプです。
 
