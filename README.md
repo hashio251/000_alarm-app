@@ -1,10 +1,11 @@
 # CALM & CLEAR | アラーム
 
+<div style="display: flex; gap: .5em;">
 <img src="./screen-image.png" alt="アプリの画面イメージ" width="200px">
 <img src="./screen-image-timer.png" alt="アプリの画面イメージ" width="200px">
 <img src="./screen-image-stopwatch.png" alt="アプリの画面イメージ" width="200px">
 <img src="./screen-image-worldtime.png" alt="アプリの画面イメージ" width="200px">
-
+</div>
 
 Figma の `2026-11-09_mocup` と `2026-11-30_mood-board｜Calm & Clear` を参考にしたブラウザ版アラームのプロトタイプです。
 
