@@ -1,5 +1,7 @@
 # CALM & CLEAR | アラーム
 
+![preview](./screen-image.png)
+
 Figma の `2026-11-09_mocup` と `2026-11-30_mood-board｜Calm & Clear` を参考にしたブラウザ版アラームのプロトタイプです。
 
 ## 起動方法
