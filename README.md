@@ -1,6 +1,6 @@
 # CALM & CLEAR | アラーム
 
-![preview](./screen-image.png)
+<img src="./screen-image.png" alt="アプリの画面イメージ" width="400px">
 
 Figma の `2026-11-09_mocup` と `2026-11-30_mood-board｜Calm & Clear` を参考にしたブラウザ版アラームのプロトタイプです。
 
